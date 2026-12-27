@@ -1,4 +1,14 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+
+# Artefatos locais das versões anteriores do site
 node_modules/
 dist/
 .vite/
+.vitepress/cache/
+.vitepress/dist/
 *.local

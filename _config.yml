@@ -1,0 +1,21 @@
+title: Pedro Victor
+email: aspeddro@gmail.com
+description: Meu website
+url: "https://aspeddro.github.io"
+baseurl: ""
+lang: pt-BR
+markdown: kramdown
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - dist

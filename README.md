@@ -1,32 +1,51 @@
 # aspeddro.github.io
 
-## Requirements
+Site pessoal desenvolvido com Jekyll.
 
-- Node.js 26
-- npm
+## Requisitos
 
-## Setup
+- Ruby 3.3 (definido em `.ruby-version`)
+- Bundler
+
+## Executar localmente
+
+Na pasta do projeto, instale as dependências:
 
 ```sh
-npm i
+bundle config set --local path vendor/bundle
+bundle install
 ```
 
-Start the server:
+Inicie o servidor:
 
-```bash
-npm run dev
+```sh
+bundle exec jekyll serve --livereload
 ```
 
-open `http://localhost:5173`
+Abra <http://localhost:4000>. Para encerrar, pressione `Ctrl+C`.
+Após alterar `_config.yml`, reinicie o servidor.
+
+## Conteúdo e layout
+
+- `index.md`: conteúdo da página inicial. Mantenha o frontmatter YAML no início.
+- `_layouts/default.html`: estrutura HTML das páginas.
+- `assets/css/style.css`: arquivo para adicionar os estilos do site.
+- `_config.yml`: título, descrição, URL e configurações do Jekyll.
+- `404.html`: página de erro.
+
+O layout usa os estilos nativos do navegador como ponto de partida.
+Para criar outra página, adicione um arquivo Markdown com frontmatter YAML.
 
 ## Build
 
 ```sh
-npm run build
+bundle exec jekyll build
 ```
 
-Preview of build
+Os arquivos para publicação são gerados em `_site/`.
 
-```sh
-npm run preview
-```
+## GitHub Pages
+
+O workflow `.github/workflows/deploy.yml` instala as dependências Ruby, gera o
+site e publica `_site/` a cada push na branch `main`. Também pode ser iniciado
+manualmente na aba **Actions**.

@@ -1,5 +1,5 @@
 ---
-title: Pedro Castro
+title: Home
 layout: default
 ---
 
@@ -16,7 +16,7 @@ de dados e desenvolvimento de software. Sou bacharel em Economia.
 
 Abaixo estão alguns projetos dos quais participo ou já participei.
 
-#### [Base dos Dados](https://basedosdados.org/)
+### [Base dos Dados](https://basedosdados.org/)
 
 Onde trabalho atualmente, desde junho de 2023.
 
@@ -35,7 +35,7 @@ Onde trabalho atualmente, desde junho de 2023.
   - Fui um dos responsáveis pela implementação do
     [blog](https://basedosdados.org/blog)
 
-#### ReScript
+### ReScript
 
 ReScript é o projeto open source do qual participo desde 2021. Comecei
 trabalhando no servidor de linguagem ([Language Server Protocol](https://microsoft.github.io/language-server-protocol/)) e no plugin para VS Code. Depois, fui convidado para
@@ -61,7 +61,7 @@ documentação (site), fórum, LSP, Neovim, VS Code e Zed.
 
 ## Outros projetos
 
-#### data/economics
+### data/economics
 
 - [siconfir](https://github.com/aspeddro/siconfir): R package to access tax and
   accounting data of Brazilian states and municipalities provided by the
